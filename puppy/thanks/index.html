@@ -38,7 +38,7 @@ fbq('track','PageView');
   var key='lp_puppy_purchase', seen=false;
   try{seen=!!localStorage.getItem(key);}catch(e){}
   if(!seen){
-    fbq('track','Purchase',{content_name:'Цуценя без сліз',content_ids:['puppy'],content_type:'product',value:12,currency:'EUR'});
+    fbq('track','Purchase',{content_name:'Цуценя без сліз',content_ids:['puppy'],content_type:'product',value:19,currency:'EUR'});
     try{localStorage.setItem(key,String(Date.now()));}catch(e){}
   }
 })();
