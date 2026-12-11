@@ -38,7 +38,7 @@ fbq('track','PageView');
   var key='lp_progulyanka_purchase', seen=false;
   try{seen=!!localStorage.getItem(key);}catch(e){}
   if(!seen){
-    fbq('track','Purchase',{content_name:'Прогулянка без ривків',content_ids:['progulyanka'],content_type:'product',value:15,currency:'EUR'});
+    fbq('track','Purchase',{content_name:'Прогулянка без ривків',content_ids:['progulyanka'],content_type:'product',value:19,currency:'EUR'});
     try{localStorage.setItem(key,String(Date.now()));}catch(e){}
   }
 })();
