@@ -109,6 +109,16 @@ section{padding:64px 0}
 .course li:before{content:"❄";position:absolute;left:0;top:0;color:var(--red);font-size:14px}
 @media(max-width:760px){.course{grid-template-columns:1fr}.course .ph{min-height:320px}}
 
+.grps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:14px 22px}
+.grp b{display:block;font-family:'Oswald',sans-serif;font-weight:600;text-transform:uppercase;font-size:17px;color:var(--pine);margin-bottom:6px}
+.course ul{grid-template-columns:1fr!important}
+.giftbox{display:flex;align-items:center;gap:22px;background:var(--red);color:#fff;border-radius:26px;padding:26px 28px;flex-wrap:wrap}
+.giftbox .gi{font-size:54px;line-height:1}
+.giftbox>div:nth-child(2){flex:1 1 320px}
+.giftbox h3{font-weight:600;font-size:clamp(24px,3vw,30px);margin-bottom:6px;color:var(--goldSoft)}
+.giftbox p{margin:0}
+.giftbox .btn{background:var(--gold);color:var(--pine);border-color:#B88A2A;box-shadow:0 5px 0 #B88A2A}
+@media(max-width:600px){.giftbox{padding:22px}.giftbox .btn{width:100%}.course .tx{padding:22px 18px}.top .logo{font-size:17px}.pricebox{padding:18px 16px}.pricebox .big{font-size:38px}.timer div{min-width:0;flex:1}}
 /* how */
 .how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:14px}
 .how div{background:var(--snow);border:1.5px solid var(--line);border-radius:22px;padding:22px}
@@ -180,7 +190,7 @@ fbq('track','PageView');
 <div class="snow" aria-hidden="true"></div>
 
 <div class="top"><div class="wrap">
-  <a class="logo" href="/">Лапотека <b>·</b> різдвяний бандл</a>
+  <a class="logo" href="#">Різдвяний бандл <b>·</b> Наталка Виноградська</a>
   <a class="toplink" href="#tsiny">Ціни</a>
 </div></div>
 
@@ -191,7 +201,7 @@ fbq('track','PageView');
     <div class="year"><b>Рік</b><span>зворотного зв'язку<br>в Telegram-каналі</span></div>
     <h1>Різдвяний бандл: <span class="nw">4&nbsp;курси</span> зі&nbsp;знижкою</h1>
     <p class="script">від кінологині Наталки Виноградської</p>
-    <p class="lead">Спокійна собака в кафе й транспорті, прогулянка без ривків і підбирання, собака, яка лишається вдома сама, і туалет. Чотири курси в одному доступі.</p>
+    <p class="lead">Спокійна собака в кафе й транспорті, прогулянка без ривків і підбирання, собака, яка лишається вдома сама, і туалет. Усе, що треба знати про виховання вашої собаки, в одному місці.</p>
     <div class="chips"><span class="chip">БЕЗ КРИКУ І ПОКАРАНЬ</span><span class="chip">УРОКИ У ЗАПИСІ</span><span class="chip">ЗВОРОТНИЙ ЗВ'ЯЗОК</span></div>
     <div class="pricebox">
       <div class="now"><span class="lbl">Ціна зараз</span><span class="big js-price">4 500 грн</span></div>
@@ -211,75 +221,44 @@ fbq('track','PageView');
 <div class="wrap">
   <p class="kicker">Що всередині</p>
   <h2>4&nbsp;курси в одному бандлі</h2>
-  <p class="sub">Після оплати ви отримуєте доступ до закритого Telegram-каналу бандла. Там посилання на платформу кожного курсу. Два курси вже готові, ще два ми додамо в той самий канал, щойно вони вийдуть.</p>
+  <p class="sub">Після оплати ви отримуєте доступ до курсів і рік зворотного зв'язку в закритому Telegram-каналі бандла.</p>
   <div class="clist">
-
     <article class="course">
       <div class="ph"><img src="img/sydyt-lis.jpg" alt="Наталка з двома собаками спокійно сидить у засніженому лісі" loading="lazy" style="object-position:55% 70%"><span class="num">1</span></div>
       <div class="tx">
-        <span class="status ready">Доступ одразу</span>
         <h3>Комфортний пес у публічних місцях</h3>
         <p class="res">Собака спокійно лежить на місці в кафе, в гостях і в транспорті, поки ви займаєтесь своїми справами.</p>
         <div class="meta"><span>7 модулів</span><span>25 уроків</span><span>30 відео</span></div>
-        <ul>
-          <li>Команда «Місце», у тому числі в кафе</li>
-          <li>Команда «Сидіти» і витримка</li>
-          <li>Вправа «Очі»: погляд на вас</li>
-          <li>Наведення</li>
-          <li>Правильний вхід</li>
-          <li>Транспорт</li>
-          <li>Дисципліна</li>
-        </ul>
+        <div class="grps"><div class="grp"><b>«Місце»</b><ul><li>Вчимо команду «місце»</li><li>Додаємо провокації: рух, звуки, іграшки</li><li>Розбір помилок і приклад тренування учениці</li><li>Якщо у вас кілька собак</li><li>«Місце» в кафе: реальне тренування</li></ul></div><div class="grp"><b>«Сидіти» і «Очі»</b><ul><li>Сідаємо за командою і за жестом</li><li>Витримка</li><li>Собака дивиться на вас, навіть коли довкола цікаво</li></ul></div><div class="grp"><b>Наведення і правильний вхід</b><ul><li>Ведемо собаку за рукою</li><li>Спокійно виходимо з квартири і заходимо в приміщення</li><li>Що робити, коли собака не слухається</li></ul></div><div class="grp"><b>Транспорт і дисципліна</b><ul><li>У транспорті, маршрутці й поїзді</li><li>Коли собака ігнорує і не реагує на їжу</li><li>Рух з розворотами і самоконтроль</li></ul></div></div>
       </div>
     </article>
-
     <article class="course">
       <div class="ph"><img src="img/progulyanka.jpg" alt="Наталка з малинуа на повідку в засніженому парку" loading="lazy" style="object-position:50% 45%"><span class="num">2</span></div>
       <div class="tx">
-        <span class="status ready">Доступ одразу</span>
         <h3>Спокійна прогулянка без ривків і підбирання</h3>
         <p class="res">Повідець провисає, собака не ковтає все з землі, спокійніше проходить повз інших собак і прибігає на «до мене».</p>
-        <div class="meta"><span>12 уроків</span><span>3 етапи</span><span>15–20 хв на прогулянці</span></div>
-        <ul>
-          <li>Контакт і харчова мотивація на вулиці</li>
-          <li>«Поруч» і повідець без ривків</li>
-          <li>Що робити, коли собака реагує на інших собак і людей</li>
-          <li>«До мене» з першої команди</li>
-          <li>Непідбір: перестає тягнути в пащу все підряд</li>
-        </ul>
+        <div class="meta"><span>3 етапи</span><span>12 уроків</span><span>чек-лист і трекер</span></div>
+        <div class="grps"><div class="grp"><b>Контакт і мотивація</b><ul><li>Чому собака не слухається на вулиці і де знайти час на тренування</li><li>Чому не їсть на вулиці і як це змінити без голодування</li><li>Як стати для собаки цікавішим за все навколо</li></ul></div><div class="grp"><b>Повідець і тригери</b><ul><li>Яку амуніцію обрати і як побудувати прогулянку</li><li>«Поруч» поетапно: від смаколика до навички</li><li>Спокійно повз собак, людей, дітей і велосипеди</li><li>Що робити в моменті, коли собака вже реагує</li></ul></div><div class="grp"><b>«До мене» і нічого з землі</b><ul><li>«До мене» крок за кроком, без хабарів їжею</li><li>Чому собака підбирає з землі: неочевидна причина</li><li>Самоконтроль біля їжі і як привчити до намордника</li><li>Собака кинулась: що робити в перші секунди</li></ul></div></div>
       </div>
     </article>
-
     <article class="course">
       <div class="ph"><img src="img/obiymy.jpg" alt="Наталка тримає на руках двох собак" loading="lazy" style="object-position:50% 30%"><span class="num">3</span></div>
       <div class="tx">
-        <span class="status soon">Додамо найближчим часом</span>
         <h3>Собака залишається вдома</h3>
         <p class="res">Собака спокійно чекає на вас удома: без виття під дверима, гавкоту на кожен звук і погризених речей.</p>
         <div class="meta"><span>Уроки в записі</span></div>
-        <ul>
-          <li>Привчання до боксу</li>
-          <li>Команда «Місце» вдома</li>
-          <li>Як лишати собаку без місця і без клітки</li>
-          <li>Як поступово подовжувати час наодинці</li>
-        </ul>
+        <div class="grps"><div class="grp"><b>Що в курсі</b><ul><li>Привчання до боксу</li><li>Команда «Місце» вдома</li><li>Як лишати собаку без місця і без клітки</li><li>Як поступово подовжувати час наодинці</li></ul></div></div>
       </div>
     </article>
-
     <article class="course">
       <div class="ph"><img src="img/sydyt-nebo.jpg" alt="Наталка з двома собаками на снігу" loading="lazy" style="object-position:50% 70%"><span class="num">4</span></div>
       <div class="tx">
-        <span class="status soon">Відкриється пізніше</span>
-        <h3>Туалет</h3>
-        <p class="res">Як привчити собаку ходити в туалет у правильному місці і спокійно перебувати в клітці.</p>
+        <h3>Все про туалет</h3>
+        <p class="res">Собака ходить у туалет там, де треба, а клітка стає для неї спокійним місцем, а не покаранням.</p>
         <div class="meta"><span>Уроки в записі</span></div>
-        <ul>
-          <li>Привчання до туалету</li>
-          <li>Привчання до клітки</li>
-        </ul>
+        <div class="grps"><div class="grp"><b>Що в курсі</b><ul><li>Привчання до пелюшки</li><li>Привчання до туалету на вулиці</li><li>Привчання до клітки</li></ul></div></div>
       </div>
     </article>
-
   </div>
 </div>
 </section>
@@ -288,7 +267,7 @@ fbq('track','PageView');
 <div class="wrap">
   <p class="kicker">Ціна зростає</p>
   <h2>Що раніше, то дешевше</h2>
-  <p class="sub">Ви платите один раз і отримуєте всі чотири курси, зокрема ті, що вийдуть пізніше.</p>
+  <p class="sub">Ви платите один раз і отримуєте всі чотири курси.</p>
   <div class="ladder">
     <div class="step" data-i="0"><div class="d">15–21 грудня</div><div class="p">4 500 грн</div><div class="n">Найнижча ціна</div></div>
     <div class="step" data-i="1"><div class="d">22–31 грудня</div><div class="p">5 000 грн</div><div class="n">До Нового року</div></div>
@@ -298,6 +277,14 @@ fbq('track','PageView');
 </div>
 </section>
 
+<section class="gift" style="padding-top:0">
+<div class="wrap"><div class="giftbox">
+  <div class="gi">🎁</div>
+  <div><h3>Подарунок рідним і близьким</h3><p>У ваших рідних чи друзів є собака? Бандл можна купити в подарунок. Після оплати просто перешліть людині посилання на Telegram-канал, і вона отримає доступ до курсів.</p></div>
+  <a class="btn js-buy" href="#tsiny">Подарувати</a>
+</div></div>
+</section>
+
 <section style="padding-top:0">
 <div class="wrap">
   <p class="kicker">Як усе влаштовано</p>
@@ -305,7 +292,7 @@ fbq('track','PageView');
   <div class="how">
     <div><span class="i">1</span><b>Оплата</b>Оплачуєте бандл карткою на захищеній сторінці WayForPay.</div>
     <div><span class="i">2</span><b>Telegram-канал</b>Одразу отримуєте посилання на закритий канал «Різдвяний бандл».</div>
-    <div><span class="i">3</span><b>Платформи курсів</b>У каналі посилання на платформу кожного курсу. Нові курси з'являються там само.</div>
+    <div><span class="i">3</span><b>Платформи курсів</b>У каналі посилання на платформу кожного курсу.</div>
     <div><span class="i">4</span><b>Рік зворотного зв'язку</b>Цілий рік ставите питання по вправах у Telegram-каналі бандла.</div>
   </div>
 </div>
@@ -365,8 +352,8 @@ fbq('track','PageView');
   <h2>Часті питання</h2>
   <div class="faq">
     <details><summary>Коли я отримаю доступ?</summary><p>Одразу після оплати ви отримуєте посилання на закритий Telegram-канал бандла. У ньому посилання на платформи курсів.</p></details>
-    <details><summary>Два курси ще не вийшли. Що я отримаю зараз?</summary><p>Одразу відкриваються «Комфортний пес у публічних місцях» і «Спокійна прогулянка без ривків і підбирання». «Собака залишається вдома» і «Туалет» ми додамо в той самий канал, щойно вони будуть готові. Доплачувати не потрібно.</p></details>
     <details><summary>Чи є зворотний зв'язок?</summary><p>Так, цілий рік з дня оплати. Питання по вправах ставите в Telegram-каналі бандла. Уроки в записі, окремих онлайн-зустрічей немає.</p></details>
+    <details><summary>Можна купити бандл у подарунок?</summary><p>Так. Бандл можна подарувати рідним або близьким, у яких є собака. Після оплати перешліть людині посилання на Telegram-канал бандла, і вона отримає доступ до курсів.</p></details>
     <details><summary>Підійде, якщо в мене цуценя?</summary><p>Так. Курси підходять собакам будь-якого віку й розміру. З цуценям навіть простіше: ви одразу закладаєте правильні звички.</p></details>
     <details><summary>Скільки часу треба на тренування?</summary><p>10–15 хвилин кілька разів на день: вдома, на прогулянці чи в кафе. Окремо виділяти години не потрібно.</p></details>
     <details><summary>Якщо не підійде?</summary><p>Протягом 14 днів після оплати можна відмовитися і повернути кошти. Напишіть нам за контактами внизу сторінки.</p></details>
