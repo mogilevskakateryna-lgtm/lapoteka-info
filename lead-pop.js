@@ -9,6 +9,7 @@
   var VALUE=parseFloat((me&&me.getAttribute('data-value'))||'0')||0;
   var FORM='https://docs.google.com/forms/d/e/1FAIpQLSfngvDPrr6472UO8MIiqEMNxL7oEH-9OnBY1dqYzbana5SvnQ/formResponse';
   var F={email:'entry.2075311844',phone:'entry.334052432',page:'entry.866083529',src:'entry.2121409669'};
+  var CUR=(me&&me.getAttribute('data-currency'))||'EUR';
   var KEY='lp_lead_'+PID;
 
   function get(k){try{return localStorage.getItem(k);}catch(e){return null;}}
@@ -97,7 +98,7 @@
     body.append(F.src,get('lp_src')||document.referrer||'direct');
     var done=false;
     function go(){if(done)return;done=true;set(KEY,'1');location.href=target;}
-    try{fbq('track','Lead',{content_name:PRODUCT,content_ids:[PID],value:VALUE,currency:'EUR'});}catch(x){}
+    try{fbq('track','Lead',{content_name:PRODUCT,content_ids:[PID],value:VALUE,currency:CUR});}catch(x){}
     try{
       fetch(FORM,{method:'POST',mode:'no-cors',keepalive:true,body:body}).then(go,go);
     }catch(x){go();}
