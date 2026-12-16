@@ -11,10 +11,10 @@
 <meta property="og:description" content="Навчіть собаку не тягнути повідець, не підбирати з землі і спокійніше проходити повз інших собак. Без крику й жорстких методів. 19 €, гарантія 14 днів.">
 <meta property="og:image" content="https://lapoteka.info/progulyanka/img/progulyanka-nazustrich.jpg">
 <meta name="theme-color" content="#FBF6F0">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/progulyanka/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Lora:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Lora:wght@500;600;700&family=Rubik:wght@500;600;700;800&family=Nunito:wght@400;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap">
 <style>
 :root{--bg:#FBF6F0;--surface:#FFFFFF;--soft:#EEF0E4;--ink:#2A211C;--muted:#665850;--line:#E6DACF;--accent:#3F6B4E;--accentSoft:#DCE8DD;--hi:#F2C14E;--dark:#22302A;--darkInk:#FBF6F0;--darkMuted:#C7D1C9;--darkLine:#3D4D45}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
@@ -64,6 +64,9 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--hi);outline-offset:
 .pop[hidden],[hidden]{display:none!important}
 .chk{display:flex;gap:12px;align-items:flex-start}
 .chk svg{flex:none;margin-top:3px}
+.pup-sm{display:none}.m-bar{display:none}
+@media (max-width:760px){.pup-sm{display:block}.pup-lg{display:none!important}.hero-art{min-height:0!important;flex-direction:row!important;flex-wrap:wrap;gap:8px}.hero-art>div{position:static!important;max-width:none!important;flex:1 1 150px}.hdr{padding:8px 16px!important}.hdr-name{font-size:13px!important;white-space:normal!important;line-height:1.2}.hdr-start{font-size:11px!important}.hero{padding-top:0!important;padding-left:16px!important;padding-right:16px!important;padding-bottom:20px!important}.hero h1{font-size:22px!important}.hero-l{gap:9px!important}.m-bar{display:flex!important}.chips{gap:4px 10px!important;font-size:12px!important}}
+@media (max-width:760px){.hero h1{font-size:27px!important;line-height:1.3!important;clear:both;padding-top:6px}.guar{display:none!important}.qrow{display:grid!important;grid-template-columns:minmax(0,1fr) auto;column-gap:8px}.qrow img{float:none!important;grid-column:2;grid-row:1;margin:0!important}.qrow p{grid-column:1;grid-row:1;align-self:center;margin:0!important}.qrow h1{grid-column:1/3;grid-row:2}}
 </style>
 <!-- Meta Pixel -->
 <script>
@@ -78,68 +81,59 @@ document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e
 </head>
 <body>
 
-<!-- 1. ПЕРШИЙ ЕКРАН -->
-<section style="padding:16px 16px 40px">
-<div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(360px,100%),1fr));gap:40px;align-items:start">
-<div style="display:flex;flex-direction:column;gap:16px">
-  <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
-    <div class="osw" style="display:flex;align-items:center;gap:8px;font-weight:700;font-size:17px;letter-spacing:.5px;text-transform:uppercase;white-space:nowrap;color:var(--accent)">
-      <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><ellipse cx="12" cy="16" rx="5" ry="4.2"/><circle cx="5.5" cy="10" r="2.2"/><circle cx="9.5" cy="6" r="2.2"/><circle cx="14.5" cy="6" r="2.2"/><circle cx="18.5" cy="10" r="2.2"/></svg>Прогулянка без ривків
-    </div>
-    <div style="font-size:13px;font-weight:700;white-space:nowrap;color:var(--muted)">Доступ одразу після оплати</div>
-  </div>
+<div style="font-family: 'Nunito', system-ui, sans-serif">
+<!-- Шапка -->
+<header class="hdr" style="max-width: 1180px; margin: 0 auto; padding: 10px 20px; display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: nowrap">
+<div style="display: flex; align-items: center; gap: 9px">
 
-  <div style="display:flex;gap:10px;align-items:stretch">
-    <div style="position:relative;flex:1;background:var(--surface);border-radius:18px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;box-shadow:0 2px 12px rgba(0,0,0,.06)">
-      <div style="font-size:16px;line-height:1.35;font-weight:500">Собака тягне повідець, кидається на інших собак і підбирає все з землі?</div>
-      <div style="font-size:13px;color:var(--muted)">dogtrainer.vynohradska</div>
-      <div style="position:absolute;right:-8px;top:22px;width:16px;height:16px;background:var(--surface);transform:rotate(45deg)"></div>
-    </div>
-    <div style="flex:none;width:92px;border-radius:18px;overflow:hidden;background:var(--soft)"><img src="img/avatar.jpg" alt="Наталка Виноградська" style="width:100%;height:100%;object-fit:cover"></div>
-  </div>
+<span class="hdr-name" style="font-family: 'Rubik', sans-serif; font-size: 17px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.3px; white-space: nowrap">Прогулянка без ривків та підбирання</span>
+</div>
+<span class="hdr-start" style="font-size: 13px; font-weight: 600; color: #665850; display: flex; align-items: center; gap: 7px; white-space: nowrap"><span style="width: 8px; height: 8px; border-radius: 50%; background: #3BA55C; display: inline-block"></span>Доступ одразу після оплати</span>
+</header>
 
-  <h1 class="osw" style="margin:6px 0 0;font-weight:700;font-size:clamp(28px,4.2vw,46px);line-height:1.06;text-transform:uppercase">Навчіть собаку не тягнути повідець, не підбирати з землі й спокійніше проходити повз інших собак за 3 тижні</h1>
-  <div style="display:flex;align-items:center;gap:10px">
-    <svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true" style="flex:none"><path d="M12 2.5l8 3v6c0 5-3.4 8.6-8 10-4.6-1.4-8-5-8-10v-6l8-3z" fill="var(--accent)"/><path d="M8.3 12.2l2.6 2.6 4.8-5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    <div class="osw" style="font-weight:600;font-size:clamp(20px,2.6vw,27px);text-transform:uppercase;line-height:1.1">або повернемо кошти</div>
-  </div>
-
-  <div style="display:flex;gap:14px;align-items:stretch;margin-top:4px">
-    <div style="flex:1 1 220px;border-left:4px solid var(--accent);padding-left:14px;display:flex;flex-direction:column;gap:10px">
-      <div class="osw" style="font-weight:600;font-size:17px;text-transform:uppercase;line-height:1.2">Курс кінологині Наталки Виноградської</div>
-      <div style="font-size:14px;line-height:1.4">Вдома ваша собака суцільна душка, а на вулиці ураган: тягне так, що болять руки, кидається на інших собак, ковтає з землі все підряд і не чує «до мене». За 12 коротких уроків ви навчите її йти поруч, спокійно проходити повз собак і людей та прибігати з першого разу. Підходить собакам будь-якого віку й розміру.</div>
-      <div style="display:flex;gap:6px;flex-wrap:wrap"><span class="tag">БЕЗ КРИКУ</span><span class="tag">БЕЗ СТРОГАЧІВ</span><span class="tag">15–20 ХВ НА ПРОГУЛЯНЦІ</span></div>
-    </div>
-    <div class="m-only" style="flex:0 0 104px;border-radius:18px;overflow:hidden;background:var(--soft)"><img src="img/progulyanka-nazustrich.jpg" alt="" style="width:100%;height:100%;object-fit:cover;object-position:center 70%"></div>
-  </div>
-
-  <div style="position:relative;margin-top:14px">
-    <a href="https://secure.wayforpay.com/payment/s33944cbd2552" class="btn">ПОЧАТИ ЗА <s>99 €</s> 19 €</a>
-    <div class="osw" style="position:absolute;top:-15px;right:8px;transform:rotate(3deg);background:var(--hi);color:#1A1A1A;font-size:15px;font-weight:700;padding:4px 10px;border-radius:6px;border:1.5px solid #1A1A1A">+4 БОНУСИ: <span class="th">00</span>:<span class="tm">00</span>:<span class="ts">00</span></div>
-  </div>
-  <div style="display:flex;align-items:center;justify-content:center;gap:8px;font-size:15px;font-weight:600">
-    <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" fill="#3BA55C"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    2000+ власників собак уже працювали з Наталкою
-  </div>
-  <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px">
-    <div style="background:var(--surface);border-radius:16px;padding:14px 12px;text-align:center;font-size:14px;line-height:1.3"><b>14 днів</b> на повернення коштів без зайвих питань</div>
-    <div style="background:var(--surface);border-radius:16px;padding:14px 12px;text-align:center;font-size:14px;line-height:1.3"><b>Усі уроки одразу після оплати</b> у закритому Telegram-каналі</div>
-  </div>
+<!-- HERO -->
+<section class="hero" style="max-width: 1180px; margin: 0 auto; padding: 4px 20px 28px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); gap: 18px 36px; align-items: stretch">
+<div class="hero-l" style="display: flex; flex-direction: column; gap: 12px; justify-content: center">
+<div class="qrow" style="display: flow-root"><img class="pup-sm" src="img/dog-nobg.svg" alt="Мальований пес на повідку" style="float: right; width: 138px; height: auto; margin: -4px -6px 2px 6px"><p style="margin: 0 0 10px; font-size: 15px; font-weight: 700; color: #3F6B4E; line-height: 1.35">Собака тягне повідець, кидається на інших собак і підбирає все з землі?</p><h1 style="margin: 0; font-family: 'Rubik', sans-serif; font-weight: 700; text-transform: uppercase; font-size: clamp(23px, 2.9vw, 36px); line-height: 1.12; letter-spacing: -0.2px">Навчіть собаку <span style="color: #3F6B4E">не тягнути повідець, не підбирати з землі й спокійніше проходити повз інших собак</span> за 3 тижні</h1></div>
+<p class="guar" style="margin: 0; display: flex; align-items: center; gap: 8px; font-family: 'Rubik', sans-serif; font-weight: 600; text-transform: uppercase; font-size: 16px"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l8 3v6c0 5-3.4 8.6-8 10-4.6-1.4-8-5-8-10v-6l8-3z" fill="#3BA55C"></path><path d="M8.3 12.2l2.6 2.6 4.8-5" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>або повернемо кошти</p>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 15px; line-height: 1.45; color: #4A3D36"><span class="d-only">Вдома ваша собака суцільна душка, а на вулиці ураган: тягне так, що болять руки, кидається на інших собак, ковтає з землі все підряд і не чує «до мене». За 12 коротких уроків ви навчите її йти поруч, спокійно проходити повз собак і людей та прибігати з першого разу.<br>Підходить собакам будь-якого віку та розміру.</span><span class="m-only">За 12 коротких уроків ви навчите собаку йти поруч, спокійно проходити повз собак і людей та прибігати з першого разу.<br>Підходить собакам будь-якого віку та розміру.</span></span>
+<div style="display: flex; align-items: stretch; gap: 12px; background: #FFFFFF; border: 1px solid #E9D9CC; border-radius: 16px; padding: 8px; margin-top: 6px">
+<img src="img/avatar.jpg" alt="Наталка Виноградська з Крамом" style="width: 86px; align-self: stretch; min-height: 92px; border-radius: 12px; object-fit: cover; object-position: 50% 30%; flex: none">
+<div style="display: flex; flex-direction: column; gap: 3px; line-height: 1.3">
+<span style="font-family: 'Rubik', sans-serif; font-size: 14px; font-weight: 700; text-transform: uppercase">Курс кінологині Наталки Виноградської</span>
+<span style="font-size: 13px; color: #4A3D36"><b style="color: #3F6B4E">7 років досвіду,</b> 5,5 з них — у притулку</span>
+<span style="font-size: 13px; color: #4A3D36"><b style="color: #3F6B4E">2000+</b> власників собак уже працювали з Наталкою</span>
+</div>
 </div>
 
-<div class="d-only photo" style="position:relative;height:760px;border-radius:32px">
-  <img src="img/progulyanka-nazustrich.jpg" alt="Наталка Виноградська зі своєю собакою" style="object-position:center 70%">
-  <div style="position:absolute;left:20px;top:20px;background:var(--surface);border-radius:16px;padding:12px 16px;display:flex;gap:12px;align-items:center">
-    <div class="osw" style="font-weight:700;font-size:34px;color:var(--accent);line-height:1">7</div>
-    <div style="font-size:14px;line-height:1.3">років досвіду,<br>5,5 з них у притулку</div>
-  </div>
-  <div style="position:absolute;left:20px;right:20px;bottom:20px;background:var(--surface);border-radius:18px;padding:16px 18px">
-    <div class="serif" style="font-size:19px;font-weight:600;line-height:1.35">«Я не знала, що він так зможе!»</div>
-    <div style="font-size:14px;color:var(--muted)">найчастіше, що Наталка чує від клієнтів</div>
-  </div>
+</div>
+<div class="chips" style="display: flex; gap: 6px 16px; flex-wrap: wrap; font-family: 'Rubik', sans-serif; font-size: 13px; font-weight: 600; text-transform: uppercase">
+<span style="display: flex; align-items: center; gap: 5px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#3F6B4E" stroke-width="2.6" aria-hidden="true"><path d="M4 12l5 5L20 6"></path></svg>Без крику</span>
+<span style="display: flex; align-items: center; gap: 5px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#3F6B4E" stroke-width="2.6" aria-hidden="true"><path d="M4 12l5 5L20 6"></path></svg>Без строгачів</span>
+<span style="display: flex; align-items: center; gap: 5px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#3F6B4E" stroke-width="2.6" aria-hidden="true"><path d="M4 12l5 5L20 6"></path></svg>15–20 хв на прогулянці</span>
+</div>
+<div style="display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-top: 2px">
+<a href="https://secure.wayforpay.com/payment/s33944cbd2552" style="background: #3F6B4E; color: #FFFFFF; text-decoration: none; font-family: 'Rubik', sans-serif; font-weight: 700; text-transform: uppercase; font-size: 17px; padding: 15px 28px; border-radius: 999px; box-shadow: 0 4px 0 #2B4A36">Почати за 19 €</a>
+<div style="display: flex; flex-direction: column; line-height: 1.3; font-size: 14px">
+<span style="color: #665850; font-size: 19px; font-weight: 700">замість <s>99 €</s></span>
+<span style="font-weight: 800">+4 бонуси ще <span style="color: #3F6B4E"><span class="th">00</span>:<span class="tm">00</span>:<span class="ts">00</span></span></span>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 13px; color: #4A3D36">
+<span><b>14 днів</b> на повернення коштів</span>
+</div>
+</div>
+
+<div class="hero-art" style="position: relative; display: flex; align-items: center; justify-content: center; min-height: clamp(300px, 34vw, 460px)">
+<img class="pup-lg" src="img/dog.svg" alt="Мальований пес на повідку" style="width: 100%; max-width: 460px; height: auto; display: block">
+<div style="position: absolute; right: 0; top: 4%; background: #2A211C; color: #FBF6F0; border-radius: 14px; padding: 8px 12px; max-width: 190px">
+<p style="margin: 0; font-weight: 800; font-size: 13px; line-height: 1.3">«Я не знала, що він так зможе!»</p>
+<p style="margin: 2px 0 0; font-size: 11px; color: #D4C6BB">найчастіше, що Наталка чує від клієнтів</p>
 </div>
 </div>
 </section>
+</div>
 
 <!-- 2. БОНУСИ ЗА ТАЙМЕРОМ -->
 <section class="dark" style="padding:48px 16px">
@@ -677,9 +671,14 @@ document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e
   </div>
 </section>
 
-<div class="m-only" style="position:sticky;bottom:0;z-index:5;padding:10px 12px;background:var(--surface);border-top:1px solid var(--line);box-shadow:0 -6px 18px rgba(0,0,0,.08);display:flex;gap:10px;align-items:center">
-  <div style="flex:1;line-height:1.2"><div class="osw" style="font-weight:700;font-size:22px;color:var(--accent)">19 € <s style="font-size:15px;color:var(--muted);font-weight:500">99 €</s></div><div style="font-size:12px;color:var(--muted)">бонуси ще <span class="th">00</span>:<span class="tm">00</span>:<span class="ts">00</span></div></div>
-  <a href="https://secure.wayforpay.com/payment/s33944cbd2552" class="osw" style="background:var(--accent);color:#fff;text-decoration:none;padding:14px 20px;border-radius:12px;font-weight:600;font-size:18px">ПОЧАТИ</a>
+<!-- Нижня плашка на телефоні -->
+<div class="m-bar" style="position: sticky; bottom: 0; z-index: 5; background: #22302A; color: #FBF6F0; padding: 9px 12px 9px 16px; align-items: center; gap: 10px; border-radius: 18px 18px 0 0">
+<div style="flex: 1; display: flex; flex-direction: column; line-height: 1.2">
+<span style="font-family: 'Rubik', sans-serif; font-weight: 700; font-size: 22px; color: #F2C14E">19 € <s style="font-size: 15px; font-weight: 500; color: #B8A99E">99 €</s></span>
+<span style="font-size: 12px; color: #D4C6BB">+4 бонуси ще <b style="color: #FBF6F0"><span class="th">00</span>:<span class="tm">00</span>:<span class="ts">00</span></b></span>
+</div>
+<a href="https://secure.wayforpay.com/payment/s33944cbd2552" style="background: #3F6B4E; color: #FFFFFF; text-decoration: none; font-family: 'Rubik', sans-serif; font-weight: 700; text-transform: uppercase; font-size: 16px; padding: 13px 24px; border-radius: 999px">Почати</a>
+</div>
 </div>
 
 <div class="pop" id="pop" hidden>
