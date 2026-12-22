@@ -39,7 +39,7 @@ fbq('track','PageView');
   var paid=/[?&]paid=1/.test(location.search), key='lp_dohliad_purchase', seen=false;
   try{seen=!!localStorage.getItem(key);}catch(e){}
   if(paid&&!seen){
-    fbq('track','Purchase',{content_name:'Догляд без боротьби',content_ids:['dohliad'],content_type:'product',value:12,currency:'EUR'});
+    fbq('track','Purchase',{content_name:'Догляд без боротьби',content_ids:['dohliad'],content_type:'product',value:19,currency:'EUR'});
     try{localStorage.setItem(key,String(Date.now()));}catch(e){}
   }
   if(paid&&history.replaceState){history.replaceState(null,'',location.pathname);}
