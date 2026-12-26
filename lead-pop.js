@@ -10,6 +10,7 @@
   var FORM='https://docs.google.com/forms/d/e/1FAIpQLSfngvDPrr6472UO8MIiqEMNxL7oEH-9OnBY1dqYzbana5SvnQ/formResponse';
   var F={email:'entry.2075311844',phone:'entry.334052432',page:'entry.866083529',src:'entry.2121409669'};
   var CUR=(me&&me.getAttribute('data-currency'))||'EUR';
+  var PRIV=(me&&me.getAttribute('data-privacy'))||'privacy.html';
   var KEY='lp_lead_'+PID;
 
   function get(k){try{return localStorage.getItem(k);}catch(e){return null;}}
@@ -53,7 +54,7 @@
    +'<p class="lp-err" aria-live="polite"></p>'
    +'<button type="submit" class="lp-go">ПЕРЕЙТИ ДО ОПЛАТИ</button>'
    +'</form>'
-   +'<p class="lp-note">Натискаючи кнопку, ви погоджуєтесь з <a href="privacy.html" target="_blank">політикою конфіденційності</a></p>'
+   +'<p class="lp-note">Натискаючи кнопку, ви погоджуєтесь з <a href="'+PRIV+'" target="_blank">політикою конфіденційності</a></p>'
    +'</div>';
   document.body.appendChild(ov);
 
