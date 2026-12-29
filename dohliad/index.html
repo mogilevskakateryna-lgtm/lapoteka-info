@@ -38,62 +38,45 @@ summary::-webkit-details-marker{display:none}
 details .sg::before{content:"+"}
 details[open] .sg::before{content:"\2212"}
 </style>
+<style>
+.fs{box-sizing:border-box;max-width:1100px;margin:0 auto;padding:18px 20px 20px;display:flex;flex-direction:column;gap:clamp(12px,2.7svh,20px);font-family:'Nunito',system-ui,sans-serif;color:#2A211C}
+.fs-name{font-size:13px;line-height:1.3;font-weight:700;color:#6B5D52;margin-bottom:-8px}
+.fs-pain{margin:0;font-size:21px;line-height:1.28;font-weight:800;text-wrap:balance}
+.fs-pic{display:block;align-self:center;width:auto;height:clamp(90px,calc(100svh - 522px),190px)}
+.fs-h{margin:0;font-family:'Rubik',sans-serif;font-weight:700;font-size:27px;line-height:1.14;text-transform:uppercase;text-wrap:balance}
+.fs-h span{color:#2C6B63}
+.fs-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:max-content max-content;gap:8px 16px;font-size:15px;line-height:1.3;font-weight:700}
+.fs-list li{display:flex;align-items:center;gap:7px}.fs-list svg{flex:none}
+.fs-who{display:flex;align-items:center;gap:12px;font-size:14px;line-height:1.35;font-weight:600;color:#6B5D52}
+.fs-who b{font-weight:800;color:#2A211C}
+.fs-who img{flex:none;width:45px;height:50px;object-fit:cover;object-position:50% 30%;border-radius:10px}
+.fs-cta{display:flex;flex-direction:column;gap:9px}
+.fs-btn{display:flex;align-items:center;justify-content:center;gap:12px;box-sizing:border-box;height:62px;border-radius:31px;background:#2C6B63;color:#fff;text-decoration:none;font-family:'Rubik',sans-serif;font-weight:700;font-size:21px;text-transform:uppercase;white-space:nowrap}
+.fs-btn:hover{background:#1F4F49;color:#fff}
+.fs-btn s{font-size:17px;font-weight:600;opacity:.85}
+.fs-note{text-align:center;font-size:13px;line-height:1.3;font-weight:600;color:#6B5D52}
+.m-bar.off{visibility:hidden}
+@media (max-width:374px){.fs{padding-left:16px;padding-right:16px}.fs-h{font-size:25px}.fs-list{font-size:12.8px;column-gap:8px}.fs-list li{gap:5px}}
+@media (min-width:761px){
+.fs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);column-gap:56px;row-gap:20px;padding:36px 24px 48px}
+.fs>*{grid-column:1}.fs-pic{grid-column:2;grid-row:1/8;align-self:center;width:100%;height:auto}
+.fs-name{font-size:15px;margin-bottom:-10px}.fs-pain{font-size:26px}.fs-h{font-size:40px}.fs-list{font-size:17px;gap:10px 28px}.fs-who{font-size:16px}.fs-cta{max-width:420px}}
+</style>
 </head>
 <body>
 <div style="background: #FBF6F0; color: #2A211C; font-family: Manrope, system-ui, sans-serif; font-size: 17px; line-height: 1.55">
 
 <div style="font-family: 'Nunito', system-ui, sans-serif">
-<!-- Шапка -->
-<header class="hdr" style="max-width: 1180px; margin: 0 auto; padding: 10px 20px; display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: nowrap">
-<div style="display: flex; align-items: center; gap: 9px">
-
-<span class="hdr-name" style="font-family: 'Rubik', sans-serif; font-size: 17px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.3px; white-space: nowrap">Догляд без боротьби</span>
-</div>
-<span class="hdr-start" style="font-size: 13px; font-weight: 600; color: #665850; display: flex; align-items: center; gap: 7px; white-space: nowrap"><span style="width: 8px; height: 8px; border-radius: 50%; background: #3BA55C; display: inline-block"></span>Старт 8 січня</span>
-</header>
-
-<!-- HERO -->
-<section class="hero" style="max-width: 1180px; margin: 0 auto; padding: 4px 20px 28px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); gap: 18px 36px; align-items: stretch">
-<div class="hero-l" style="display: flex; flex-direction: column; gap: 12px; justify-content: center">
-<div class="qrow" style="display: flow-root"><img class="pup-sm" src="img/dog-nobg.svg" alt="Мальований пухнастий песик зі щіткою" style="float: right; width: 138px; height: auto; margin: -4px -6px 2px 6px"><p style="margin: 0 0 10px; font-size: 15px; font-weight: 700; color: #2C6B63; line-height: 1.35">Знову ковтуни, кігті клацають по підлозі, а запис до грумера тільки через 2 тижні?</p><h1 style="margin: 0; font-family: 'Rubik', sans-serif; font-weight: 700; text-transform: uppercase; font-size: clamp(23px, 2.9vw, 36px); line-height: 1.12; letter-spacing: -0.2px">Доглядайте за собакою вдома правильно, <span style="color: #2C6B63">підтримуйте результат грумінгу та робіть щоденні процедури комфортними для неї</span></h1></div>
-<p class="guar" style="margin: 0; display: flex; align-items: center; gap: 8px; font-family: 'Rubik', sans-serif; font-weight: 600; text-transform: uppercase; font-size: 16px"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l8 3v6c0 5-3.4 8.6-8 10-4.6-1.4-8-5-8-10v-6l8-3z" fill="#3BA55C"></path><path d="M8.3 12.2l2.6 2.6 4.8-5" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>або повернемо кошти</p>
-<div style="display: flex; flex-direction: column; gap: 4px">
-<span style="font-size: 15px; line-height: 1.45; color: #4A3D36"><span class="d-only">5–10 хвилин на день, які допоможуть уникнути ковтунів, дискомфорту та зайвого стресу для вашого улюбленця. Кігті, розчісування, купання, лапи, вуха й зуби: покажу, як робити це самостійно, щоб ваш хвостик не вивертався, не кусався і не боявся.<br>Для маленьких і середніх порід: пуделів, мальтійських болонок, йорків, шпіців, бішонів, мальтіпу, джек-расселів, мопсів і французьких бульдогів.</span><span class="m-only">5–10 хвилин на день, які допоможуть уникнути ковтунів, дискомфорту та зайвого стресу для вашого улюбленця.<br>Для пуделів, шпіців, йорків, мальтіпу та інших порід, яким потрібен регулярний догляд.</span></span>
-<div style="display: flex; align-items: stretch; gap: 12px; background: #FFFFFF; border: 1px solid #E9D9CC; border-radius: 16px; padding: 8px; margin-top: 6px">
-<img src="img/avatar.jpg" alt="Аліна Папян" style="width: 86px; align-self: stretch; min-height: 92px; border-radius: 12px; object-fit: cover; object-position: 50% 30%; flex: none">
-<div style="display: flex; flex-direction: column; gap: 3px; line-height: 1.3">
-<span style="font-family: 'Rubik', sans-serif; font-size: 14px; font-weight: 700; text-transform: uppercase">Курс чемпіонки світу з грумінгу Аліни Папян</span>
-<span style="font-size: 13px; color: #4A3D36"><b style="color: #2C6B63">12 років</b> у грумінгу, засновниця школи Pro Grooming University</span>
-<span style="font-size: 13px; color: #4A3D36"><b style="color: #2C6B63">5+ перемог</b> на світових конкурсах, 1 місце на Groomania (Бельгія)</span>
-</div>
-</div>
-
-</div>
-<div class="chips" style="display: flex; gap: 6px 16px; flex-wrap: wrap; font-family: 'Rubik', sans-serif; font-size: 13px; font-weight: 600; text-transform: uppercase">
-<span style="display: flex; align-items: center; gap: 5px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2C6B63" stroke-width="2.6" aria-hidden="true"><path d="M4 12l5 5L20 6"></path></svg>Без укусів і сліз</span>
-<span style="display: flex; align-items: center; gap: 5px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2C6B63" stroke-width="2.6" aria-hidden="true"><path d="M4 12l5 5L20 6"></path></svg>Без зайвих покупок</span>
-<span style="display: flex; align-items: center; gap: 5px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2C6B63" stroke-width="2.6" aria-hidden="true"><path d="M4 12l5 5L20 6"></path></svg>5–10 хв на день</span>
-</div>
-<div style="display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-top: 2px">
-<a href="https://secure.wayforpay.com/payment/s3ed1d2a4881c" style="background: #2C6B63; color: #FFFFFF; text-decoration: none; font-family: 'Rubik', sans-serif; font-weight: 700; text-transform: uppercase; font-size: 17px; padding: 15px 28px; border-radius: 999px; box-shadow: 0 4px 0 #1F4F49">Почати за 19 €</a>
-<div style="display: flex; flex-direction: column; line-height: 1.3; font-size: 14px">
-<span style="color: #665850; font-size: 19px; font-weight: 700">замість <s>99 €</s></span>
-<span style="font-weight: 800">+3 бонуси ще <span style="color: #2C6B63"><span class="th">00</span>:<span class="tm">00</span>:<span class="ts">00</span></span></span>
-</div>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 13px; color: #4A3D36">
-<span><b>14 днів</b> на повернення коштів</span>
-<span><b>Уроки стартують 8 січня</b> у закритому Telegram-каналі</span>
-</div>
-</div>
-
-<div class="hero-art" style="position: relative; display: flex; align-items: center; justify-content: center; min-height: clamp(300px, 34vw, 460px)">
-<img class="pup-lg" src="img/dog.svg" alt="Мальований пухнастий песик зі щіткою" style="width: 100%; max-width: 460px; height: auto; display: block">
-<div style="position: absolute; right: 0; top: 4%; background: #2A211C; color: #FBF6F0; border-radius: 14px; padding: 8px 12px; max-width: 230px">
-<p style="margin: 0; font-weight: 800; font-size: 13px; line-height: 1.3">«Якщо вдома правильно розчісувати, стрижка тримається 1,5–2 місяці»</p>
-<p style="margin: 2px 0 0; font-size: 11px; color: #D4C6BB">Аліна Папян</p>
-</div>
-</div>
+<!-- Перший екран (29.12.2026: тільки біль, офер, ціна) -->
+<section class="fs">
+<div class="fs-name">Відеокурс «Догляд без боротьби»</div>
+<p class="fs-pain">Кігті відросли, за вушками ковтуни, а песик не дається?</p>
+<img class="fs-pic" src="img/dog-nobg.svg" alt="Мальований пухнастий песик зі щіткою та гребінцем">
+<h1 class="fs-h">Доглядайте за собакою вдома <span>без укусів і сліз</span></h1>
+<ul class="fs-list"><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="#2C6B63" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg>Розчісуйте без ковтунів</li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="#2C6B63" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg>Стрижіть кігті</li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="#2C6B63" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg>Чистіть вушка й очі</li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="#2C6B63" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg>Чистіть зуби</li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="#2C6B63" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg>Купайте й сушіть</li><li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="#2C6B63" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg>Мийте лапи</li></ul>
+<div class="fs-who"><img src="img/avatar.jpg" alt="Аліна Папян"><div><b>Аліна Папян, грумерка</b><br>Чемпіонка світу з грумінгу</div></div>
+<div class="fs-cta"><a class="fs-btn" href="https://secure.wayforpay.com/payment/s3ed1d2a4881c">Почати за 19 € <s>99 €</s></a>
+<div class="fs-note">Старт 8 січня. 14 днів на повернення коштів</div></div>
 </section>
 </div>
 
@@ -488,6 +471,10 @@ details[open] .sg::before{content:"\2212"}
 (function(){function p(n){return String(n).padStart(2,'0');}
 function t(){var d=new Date(),e=new Date(d);e.setHours(24,0,0,0);var s=Math.max(0,Math.floor((e-d)/1000));var v={th:p(Math.floor(s/3600)),tm:p(Math.floor(s%3600/60)),ts:p(s%60)};for(var k in v){document.querySelectorAll('.'+k).forEach(function(el){el.textContent=v[k];});}}
 t();setInterval(t,1000);})();
+</script>
+<script>
+/* Нижня панель з'являється, коли кнопка першого екрана вже не на екрані */
+(function(){var b=document.querySelector('.m-bar'),c=document.querySelector('.fs-btn');if(!b||!c||!('IntersectionObserver' in window))return;b.classList.add('off');new IntersectionObserver(function(e){b.classList.toggle('off',e[e.length-1].isIntersecting);}).observe(c);})();
 </script>
 <script src="/lead-pop.js" data-product="Догляд без боротьби" data-id="dohliad" data-value="19"></script>
 </body>
